@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta
+      http-equiv="Content-Type"
+      content="text/html; charset=utf-8"
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=5"
+    />
+      <meta
+        name="robots"
+        content="index, follow"
+      />
+    <!-- included from: /src/static/themes/soundsnap5/layouts/_default/baseof.php -->
+        <title>
+          Unlimited Sound Effects Library and Royalty Free Music Subscription | Soundsnap</title>
+      <!-- included from: /src/static/themes/soundsnap5/layouts/_default/baseof.php -->
+    <!-- included from: /src/static/themes/soundsnap5/layouts/_default/baseof.php -->
+      <meta
+        name="description"
+        content="Join the industry standard sound effects library and get access to more than 467,875 professional sounds. Start now for free!"
+      />
+    <!-- included from: /src/static/themes/soundsnap5/layouts/_default/baseof.php -->
+      <meta
+        name="keywords"
+        content="buy sound effects, purchase sound effects, sound effects subscription, Royalty Free Music subscription, buy Royalty Free Music, purchase Royalty Free Music, Royalty Free Music subscription"
+      />
+      <link
+        rel="canonical"
+        href="https://www.soundsnap.com/products"
+      />
+    <!-- included from: /src/static/themes/soundsnap5/layouts/_default/baseof.php -->
+      <meta
+        property="og:title"
+        content="Unlimited Sound Effects Library and Royalty Free Music Subscription | Soundsnap"
+      />
+    <!-- included from: /src/static/themes/soundsnap5/layouts/_default/baseof.php -->
+      <meta
+        property="og:description"
+        content="Join the industry standard sound effects library and get access to more than 467,875 professional sounds. Start now for free!"
+      />
+    <!-- included from: /src/static/themes/soundsnap5/layouts/_default/baseof.php -->
+      <meta
+        property="og:url"
+        content="https://www.soundsnap.com/products"
+      />
+    <!-- included from: /src/static/themes/soundsnap5/layouts/_default/baseof.php -->
+    <meta
+      property="og:type"
+      content="website"
+    />
+        <meta
+      property="og:image"
+      content="/themes/soundsnap5/assets/og_logo.png"
+    />
+            <meta
+      name="google-site-verification"
+      content="B4IdGpdkkagNMrdHBtxy8TWd2487d8QO92KqRd9NhOM"
+    />
+                <link
+      rel="icon"
+      type="image/png"
+      href="/themes/soundsnap5/assets/favicon.png"
+    />
+            <link
+      rel="apple-touch-icon"
+      href="/themes/soundsnap5/assets/apple-touch-icon-precomposed.png"
+    />
+    <link
+      rel="apple-touch-icon-precomposed"
+      href="/themes/soundsnap5/assets/apple-touch-icon-precomposed.png"
+    />
+        <!--replaced_css_output_head-->
+<link rel="stylesheet" href="/./themes/soundsnap5/style.min.136c0585.css" type="text/css">
+    <!--replaced_dynamic_data-->
+<script>var dynamic_data = {"user":{},"assetsPath":"\/themes\/soundsnap5\/assets","confirmMailImage":"\/themes\/soundsnap5\/assets\/svg\/confirm-email.svg","audioTypeSingular":"Sound","termsConfig":{"artist":{"defaultFilterField":"user.uid","defaultSearchField":"user.url","facetFields":"user.name, user.uid","fieldId":"user.uid","generalName":"library","hasDefaultFilter":true,"isHierarchial":false,"pageName":"dynamic_user","picturePath":"user.picturePath","siteName":"user.name","siteTitle":"Library","siteUrl":"user-url","siteUrlField":"user.url"},"attribute":{"defaultSearchField":"vocab.attribute.name","facetFields":"vocab.attribute.name, vocab.attribute.url","generalName":"attribute","hasDefaultFilter":false,"isHierarchial":false,"pageName":"dynamic_attribute","siteName":"vocab.attribute.name","siteTitle":"Attribute","siteUrl":"vocab-attribute","siteUrlField":"vocab.attribute.url"},"category":{"defaultSearchField":"vocab.category.lvl.0","defaultSearchFieldLv1":"vocab.category.lvl.1","facetFields":"vocab.category.lvl.0, vocab.category.url, vocab.category.lvl.1","generalName":"categories","hasDefaultFilter":false,"isHierarchial":true,"pageName":"dynamic_category","siteName":"category","siteTitle":"Category","siteUrl":"vocab-category","siteUrlField":"vocab.category.url"},"collection":{"defaultSearchField":"vocab.playlist.audio.name","facetFields":"vocab.playlist.audio.name, vocab.playlist.audio.url","generalName":"collection","hasDefaultFilter":false,"isHierarchial":false,"pageName":"dynamic_playlist.audio","siteName":"vocab.playlist.audio.name","siteTitle":"Collection","siteUrl":"vocab-playlist-audio","siteUrlField":"vocab.playlist.audio.url"},"genre":{"defaultSearchField":"vocab.genre.lvl.0","defaultSearchFieldLv1":"vocab.genre.lvl.1","facetFields":"vocab.genre.lvl.0, vocab.genre.url, vocab.genre.lvl.1","generalName":"genre","hasDefaultFilter":false,"isHierarchial":true,"pageName":"dynamic_genre","siteName":"genre","siteTitle":"Genre","siteUrl":"vocab-genre","siteUrlField":"vocab.genre.url"},"instrument":{"defaultSearchField":"vocab.instrument.name","facetFields":"vocab.instrument.name, vocab.instrument.url","generalName":"instrument","hasDefaultFilter":false,"isHierarchial":false,"pageName":"dynamic_instrument","siteName":"instrument","siteTitle":"Instrument","siteUrl":"vocab-instrument","siteUrlField":"vocab.instrument.url"},"mood":{"defaultSearchField":"vocab.mood.name","facetFields":"vocab.mood.name, vocab.mood.url","generalName":"mood","hasDefaultFilter":false,"isHierarchial":false,"pageName":"dynamic_mood","siteName":"vocab.mood","siteTitle":"Mood","siteUrl":"vocab-mood","siteUrlField":"vocab.mood.url"},"playlist":{"defaultSearchField":"vocab.playlist.beat.name","facetFields":"vocab.playlist.beat.name, vocab.playlist.beat.url","generalName":"playlist","hasDefaultFilter":false,"isHierarchial":false,"pageName":"dynamic_playlist.beat","siteName":"vocab.playlist.beat.name","siteTitle":"Playlist","siteUrl":"vocab-playlist-beat","siteUrlField":"vocab.playlist.beat.url"},"playlist_music":{"defaultSearchField":"vocab.playlist.music.name","facetFields":"vocab.playlist.beat.name, vocab.playlist.music.url","generalName":"playlist","hasDefaultFilter":false,"isHierarchial":false,"pageName":"dynamic_playlist.music","siteName":"vocab.playlist.music.name","siteTitle":"Playlist","siteUrl":"vocab-playlist-music","siteUrlField":"vocab.playlist.music.url"},"similar_to":{"defaultSearchField":"vocab.similar_to.name","facetFields":"vocab.similar_to.name, vocab.similar_to.url","generalName":"similar_to","hasDefaultFilter":false,"isHierarchial":false,"pageName":"dynamic_similar_to","siteName":"vocab.similar_to.name","siteTitle":"Similar to","siteUrl":"vocab-similar_to","siteUrlField":"vocab.similar_to.url"},"tag":{"defaultSearchField":"vocab.tag.name","facetFields":"vocab.tag.name, vocab.tag.url","generalName":"tags","hasDefaultFilter":false,"isHierarchial":false,"pageName":"dynamic_tag","siteName":"vocab.tag.name","siteTitle":"Tags","siteUrl":"vocab-tag","siteUrlField":"vocab.tag.url"}},"themeName":"soundsnap5","themesMatrix":{"music":{"full_title":"Music","search_placeholder":"Search for music","short_title":"Music","theme_name":"music5","theme_prefix":"\/stock-music","typesense_search_filter_type":"music"},"sounds":{"full_title":"Sound Effects","search_placeholder":"Search for sound effects","short_title":"SFX","theme_name":"soundsnap5","theme_prefix":"","typesense_search_filter_type":"audio"}},"virtualDomainCurrentPath":"","virtualDomainPathFound":{"0":"\/stock-music"},"virtualDomainPathsAvailable":{"0":"sound-effects","1":"stock-music"},"virtualDomainPathRootAlias":"\/sound-effects","virtualDomainPathIgnorePrefix":{"0":"\/files","1":"\/misc","2":"\/includes","3":"\/js"},"virtualDomainPathIgnoreExact":{"0":"\/"},"financePublicKey":"ewr1-dmo1BpdiSs8vszt6EPTqf7","productGroups":{"packs":[{"id":196,"price":"","rid":196,"name":"Free Plan","available":1,"description":"5 free sounds per month<br>Personal use only<br>No commercial use","tracker":"<script>\r\n  window.addEventListener(\u2018load\u2019, (event) => {\r\n    fathom.trackEvent(\u2018free trial\u2019);\r\n  });\r\n<\/script>","position":"0","notes":"Free sounds can only be used<br> for personal projects and<br> non-commercial work","type_description":"Download 5 sounds\/month for personal use","image":"assets\/svg\/product-basic.svg","duration":3652,"recurring":0,"api_code":"","new_users_only":0,"intervalLength":null,"intervalUnit":null,"totalBillingCycles":null,"trialLength":null,"trialUnit":null,"experiment_id":"a45313654f","experiment_only":0,"ac_tag_id":"4079","experiments":["a45313654f"],"price_formatted":"0","currency_symbol":"$","is_current":false,"is_default":true,"is_allowed":true,"checkout_url":"register\/","strTrial":null}],"subscriptions":[{"id":150,"price":185,"rid":150,"name":"Six Month","available":1,"description":"Up to 75 sound effects a month<br>5 music tracks a month<br>Access 465,000 professional sounds<br>4x to 5x bigger than most libraries<br>Unlimited license, use anywhere","tracker":"<script>\r\nwindow.addEventListener('load', (event) => {\r\n    fathom.trackGoal('8S18PQCP', 18500);\r\n});\r\n<\/script>","position":"0","notes":"","type_description":"Download 75 sounds and 5 music tracks a month.","image":"assets\/svg\/product-6_months.svg","duration":0,"recurring":1,"api_code":"6_month_2022","new_users_only":0,"intervalLength":6,"intervalUnit":"months","totalBillingCycles":1,"trialLength":0,"trialUnit":"days","experiment_id":"","experiment_only":0,"ac_tag_id":"165","experiments":[],"price_formatted":"185","currency_symbol":"$","is_current":false,"is_default":false,"is_allowed":true,"checkout_url":"register\/secure\/api\/purchase\/150","strTrial":null,"strInterval":" \/6 months"},{"id":111,"price":299,"rid":111,"name":"Annual","available":1,"description":"Save 23%<br>Unlimited sound effects<br>10 music tracks a month<br>Access 465,000 professional sounds<br>4x to 5x bigger than most libraries<br>Unlimited license, use anywhere","tracker":"<script>\r\nwindow.addEventListener('load', (event) => {\r\n    fathom.trackGoal('KU58HLGA', 29000);\r\n});\r\n<\/script>","position":"2","notes":"","type_description":"Unlimited sound effects and up to 10 music tracks a month.","image":"assets\/svg\/product-annual.svg","duration":0,"recurring":1,"api_code":"annual_249","new_users_only":0,"intervalLength":12,"intervalUnit":"months","totalBillingCycles":1,"trialLength":0,"trialUnit":"days","experiment_id":"annual-enterprise-special","experiment_only":0,"ac_tag_id":"89","experiments":["annual-enterprise-special"],"price_formatted":"299","currency_symbol":"$","is_current":false,"is_default":false,"is_allowed":true,"checkout_url":"register\/secure\/api\/purchase\/111","strTrial":null,"strInterval":" \/year"}],"packsCss":"4","subsCss":"8","highestSubscription":299,"is_single":false,"download_stats":{"_SUBSCRIBED":false,"subscription_start":1721464869,"subscription_duration":315360000,"subscription_end":2036824869,"trial_end":0,"price":0,"available":0,"new_users_only":0,"experiment_only":0,"experiment_id":"","name":"Not Subscribed","description":"Not Subscribed","position":0,"notes":"Not subscribed","type_description":"No subscription present","image":"","api_code":"","tracking":{"script":""},"recurring":0,"intervalLength":0,"intervalUnit":"seconds","totalBillingCycles":0,"trialLength":0,"trialUnit":"seconds","_unsafe":true,"id":0,"limits":{"audio":{"download":{"max":0,"reset":0,"on_exceed":"DENY","usage":{"id_type":null,"session":0,"period_time":0,"count":0,"sub_started":null,"notified":null,"notified_date":null,"license":"audio"}}},"music":{"download":{"max":0,"reset":0,"on_exceed":"DENY","usage":{"id_type":null,"session":0,"period_time":0,"count":0,"sub_started":null,"notified":null,"notified_date":null,"license":"music"}}}},"_EXTRA_ROLES":[],"_SM":{"_handler":"","_handles_email":false,"_degraded":false},"_is_expired":false,"trial_active":false}},"minAutoCompleteChars":2,"searchFilterType":"audio","typesenseSearchHost":"bcedfyjrhaqpigx4p","typesenseSearchKey":"eVVoTnJ6czFIdy9yQk9SaExRSFFTN1d0NlM2alc5a2YwTUF4azhqdVA5bz11YXkzeyJmaWx0ZXJfYnkiOiJwdWJsaXNoZWQ6MSAmJiB1c2VyLnVpZDohPVsyMiw3MDg5OTYsNTIzODk2MCw2NjMyNjIxLDY2NjE5MTQsNjY2MjA0Niw2NjYyOTcxLDY2NjQxMjQsNjY2NDkzNiw2NjY3MDc1LDY2NjcxNzhdICYmIHR5cGU6PVtcImF1ZGlvXCJdICYmIGNyZWF0ZWQ6PD0xNzE5NDkxNjk0IiwidXNlX2NhY2hlIjp0cnVlLCJjYWNoZV90dGwiOjEyMCwiZXhjbHVkZV9maWVsZHMiOiJjcmVkaXRzLmNyZWRpdCxjcmVkaXRzLmRpc3RyaWJ1dGlvbixjcmVkaXRzLm93bmVyc2hpcCxjcmVkaXRzLnByb193cml0ZXJfaXBpLGNyZWRpdHMucHVibGlzaGluZ19kZXNpZ25lZSxjcmVkaXRzLnB1Ymxpc2hpbmdfZGVzaWduZWVfaXBpLHVzZXIubGlicmFyeSx2ZW5kb3IubGlicmFyeS5uYW1lLHZlbmRvci5saWJyYXJ5LnVybCx2ZW5kb3IudHJhY2suaWQifQ==","typesenseNodes":{"0":"ts231.search-soundsnap.com"},"typesenseConnectionWaitTime":6000,"audioType":"Sounds","urlAliasMatrix":{"url":{"external":"{url_name}","internal":"node\/{nid}"},"user-url":{"external":"user-name\/{user.url_name}","internal":"user\/{user.uid}"},"vocab-category":{"external":"{category.parent_child_path}","internal":"taxonomy\/term\/{category.tid}"},"vocab-playlist-audio":{"external":"tags\/{playlist.audio.url_name}","internal":"taxonomy\/term\/{playlist.audio.tid}"},"vocab-playlist-music":{"external":"tags\/{playlist.music.url_name}","internal":"taxonomy\/term\/{playlist.music.tid}"},"vocab-tag":{"external":"tags\/{tag.url_name}","internal":"taxonomy\/term\/{tag.tid}"},"vocab-ucs":{"external":"taxonomy\/ucs\/{ucs.url_name}","internal":"taxonomy\/term\/{ucs.tid}"}},"hasHighlights":true,"queryParams":{"fuzzy":{"modeParameters":{"drop_tokens_threshold":3,"num_typos":2,"prioritize_exact_match":false,"prioritize_token_position":false,"typo_tokens_threshold":3},"searchMode":"fuzzy"},"strict":{"modeParameters":{"num_typos":0},"searchMode":"strict"}},"typesenseSearchCollection":"prod-2024-02-15","searchMode":false,"currentThemeName":"soundsnap5","searchPlaceholder":"Search for sound effects","languages":{"0":["Afrikaans (AF)","af"],"1":["Albanian (SQ)","sq"],"2":["Amharic (AM)","am"],"3":["Arabic (AR)","ar"],"4":["Armenian (HY)","hy"],"5":["Assamese (AS)","as"],"6":["Aymara (AY)","ay"],"7":["Azerbaijani (AZ)","az"],"8":["Bambara (BM)","bm"],"9":["Basque (EU)","eu"],"10":["Belarusian (BE)","be"],"11":["Bengali (BN)","bn"],"12":["Bhojpuri (BHO)","bho"],"13":["Bosnian (BS)","bs"],"14":["Bulgarian (BG)","bg"],"15":["Catalan (CA)","ca"],"16":["Cebuano (CEB)","ceb"],"17":["Chichewa (NY)","ny"],"18":["Chinese (Simplified) (ZH)","zh"],"19":["Chinese (Traditional) (ZH-TW)","zh-TW"],"20":["Corsican (CO)","co"],"21":["Croatian (HR)","hr"],"22":["Czech (CS)","cs"],"23":["Danish (DA)","da"],"24":["Divehi (DV)","dv"],"25":["Dogri (DOI)","doi"],"26":["Dutch (NL)","nl"],"27":["English (EN)","en"],"28":["Esperanto (EO)","eo"],"29":["Estonian (ET)","et"],"30":["Ewe (EE)","ee"],"31":["Filipino (TL)","tl"],"32":["Finnish (FI)","fi"],"33":["French (FR)","fr"],"34":["Frisian (FY)","fy"],"35":["Galician (GL)","gl"],"36":["Ganda (LG)","lg"],"37":["Georgian (KA)","ka"],"38":["German (DE)","de"],"39":["Greek (EL)","el"],"40":["Guarani (GN)","gn"],"41":["Gujarati (GU)","gu"],"42":["Haitian Creole (HT)","ht"],"43":["Hausa (HA)","ha"],"44":["Hawaiian (HAW)","haw"],"45":["Hebrew (IW)","iw"],"46":["Hindi (HI)","hi"],"47":["Hmong (HMN)","hmn"],"48":["Hungarian (HU)","hu"],"49":["Icelandic (IS)","is"],"50":["Igbo (IG)","ig"],"51":["Iloko (ILO)","ilo"],"52":["Indonesian (ID)","id"],"53":["Irish Gaelic (GA)","ga"],"54":["Italian (IT)","it"],"55":["Japanese (JA)","ja"],"56":["Javanese (JW)","jw"],"57":["Kannada (KN)","kn"],"58":["Kazakh (KK)","kk"],"59":["Khmer (KM)","km"],"60":["Kinyarwanda (RW)","rw"],"61":["Konkani (GOM)","gom"],"62":["Korean (KO)","ko"],"63":["Krio (KRI)","kri"],"64":["Kurdish (Kurmanji) (KU)","ku"],"65":["Kurdish (Sorani) (CKB)","ckb"],"66":["Kyrgyz (KY)","ky"],"67":["Lao (LO)","lo"],"68":["Latin (LA)","la"],"69":["Latvian (LV)","lv"],"70":["Lingala (LN)","ln"],"71":["Lithuanian (LT)","lt"],"72":["Luxembourgish (LB)","lb"],"73":["Macedonian (MK)","mk"],"74":["Maithili (MAI)","mai"],"75":["Malagasy (MG)","mg"],"76":["Malay (MS)","ms"],"77":["Malayalam (ML)","ml"],"78":["Maltese (MT)","mt"],"79":["Maori (MI)","mi"],"80":["Marathi (MR)","mr"],"81":["Meiteilon (Manipuri) (MNI-MTEI)","mni-Mtei"],"82":["Mizo (LUS)","lus"],"83":["Mongolian (MN)","mn"],"84":["Myanmar (Burmese) (MY)","my"],"85":["Nepali (NE)","ne"],"86":["Northern Sotho (NSO)","nso"],"87":["Norwegian (NO)","no"],"88":["Odia (Oriya) (OR)","or"],"89":["Oromo (OM)","om"],"90":["Pashto (PS)","ps"],"91":["Persian (FA)","fa"],"92":["Polish (PL)","pl"],"93":["Portuguese (PT)","pt"],"94":["Punjabi (PA)","pa"],"95":["Quechua (QU)","qu"],"96":["Romanian (RO)","ro"],"97":["Russian (RU)","ru"],"98":["Samoan (SM)","sm"],"99":["Sanskrit (SA)","sa"],"100":["Scots Gaelic (GD)","gd"],"101":["Serbian (SR)","sr"],"102":["Sesotho (ST)","st"],"103":["Shona (SN)","sn"],"104":["Sindhi (SD)","sd"],"105":["Sinhala (SI)","si"],"106":["Slovak (SK)","sk"],"107":["Slovenian (SL)","sl"],"108":["Somali (SO)","so"],"109":["Spanish (ES)","es"],"110":["Sundanese (SU)","su"],"111":["Swahili (SW)","sw"],"112":["Swedish (SV)","sv"],"113":["Tajik (TG)","tg"],"114":["Tamil (TA)","ta"],"115":["Tatar (TT)","tt"],"116":["Telugu (TE)","te"],"117":["Thai (TH)","th"],"118":["Tigrinya (TI)","ti"],"119":["Tsonga (TS)","ts"],"120":["Turkish (TR)","tr"],"121":["Turkmen (TK)","tk"],"122":["Twi (AK)","ak"],"123":["Ukrainian (UK)","uk"],"124":["Urdu (UR)","ur"],"125":["Uyghur (UG)","ug"],"126":["Uzbek (UZ)","uz"],"127":["Vietnamese (VI)","vi"],"128":["Welsh (CY)","cy"],"129":["Xhosa (XH)","xh"],"130":["Yiddish (YI)","yi"],"131":["Yoruba (YO)","yo"],"132":["Zulu (ZU)","zu"],"133":["Hebrew (HE)","he"],"134":["Javanese (JV)","jv"],"135":["Chinese (Simplified) (ZH-CN)","zh-CN"]},"translateLanguageCookie":"ojoo_search_language","translateLanguageTarget":"en"}</script><!--replaced_js_output_head-->
+<script  src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script  src="https://js.recurly.com/v4/recurly.js"></script>
+<script src="/./themes/soundsnap5/js/head.min.b7006244.js"></script>
+    <!--replaced_js_output_head_audio-->
+    <!--replaced_js_output_gtm-->
+<script  src="https://cdn.usefathom.com/script.js" type="text/javascript" data-site="SDZXNTJI" defer="" ></script>
+<script  src="https://cookie-cdn.cookiepro.com/consent/3867d0ed-1d1f-43af-9e2c-c108ffd11c91/OtAutoBlock.js" type="text/javascript" ></script>
+<script  src="https://cookie-cdn.cookiepro.com/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="3867d0ed-1d1f-43af-9e2c-c108ffd11c91" ></script>
+<script  src="https://script.tapfiliate.com/tapfiliate.js" type="text/plain" class="optanon-category-3" async="" ></script>
+<script  src="https://www.googletagmanager.com/gtag/js?id=AW-1051275725" async="" ></script>
+<script type="text/plain" class="optanon-category-3" >
+		(function(t,a,p){t.TapfiliateObject=a;t[a]=t[a]||function(){
+			(t[a].q=t[a].q||[]).push(arguments)}})(window,'tap');
+			tap('create', '0');
+			tap('detect');
+</script>
+<script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {'ad_storage': 'denied', 'wait_for_update': 500 });
+gtag('consent', 'default', {'functionality_storage': 'granted'});
+gtag('js', new Date());
+gtag('config', 'AW-1051275725');
+</script>
+<script>window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({'allowTrigger': 'enable'});
+</script>
+<script>window.dataLayer = window.dataLayer || [];function OptanonWrapper() { window.dataLayer.push( { event: 'OneTrustGroupsUpdated' } ) }</script>
+    <!--replaced_js_output_gtm-last-->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KQ5H9V5');</script>
+      </head>
+  <body class='commerce-wrapper'>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KQ5H9V5" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><div id="container">
+    <div
+  id="header-wrapper">
+  <div class="header">
+    <div class="logo">
+      <div class="row flex-vcenter">
+        <div class="col-4 mobile-only">
+          <div class="responsive-menu-button">
+            <span class="icon-menu"></span>
+            <span class="hide-380">Menu</span>
+          </div>
+        </div>
+        <a href="/" class="col-4 col-md-12">
+          <img
+            alt="Sounds from Soundsnap"
+            src="/themes/soundsnap5/assets/svg/logo-small.svg"
+          />
+        </a>
+        <div class="col-4 mobile-only">
+          <div class="icon-search responsive-search-button"></div>
+        </div>
+      </div>
+    </div>
+<div
+  class="search"
+  id="search"
+  v-cloak
+>
+  <search-bar
+    :class="{'has-focus': hasFocus }"
+  >
+    <i class="icon-search"></i>
+    <input
+      @keydown.up.prevent="select(selected-1)"
+      @keydown.down.prevent="select(selected+1)"
+      @keydown.left.stop=""
+      @keydown.right.stop=""
+      @click="focusInput"
+      @keyup.enter.prevent="executeSearch()"
+      @input="searchQuery = $event.target.value"
+      @focus.prevent="setFocus(true, $event)"
+      @blur.prevent="setFocus(false, $event)"
+      @submit.prevent.stop=""
+      :value="searchQuery"
+      ref="searchInput"
+      :placeholder="viewPort.isMDorWider ? (selectedTheme && selectedTheme.search_placeholder || searchPlaceholder) : 'Search'"
+      class="search-input"
+      type="text"
+      maxlength="128"
+      role="searchbox"
+      aria-label="Search"
+      name="query"
+      autocomplete="OFF"
+    />
+    <i
+      class="icon-close"
+      v-if="searchQuery && !makingRequest"
+      @click.stop.prevent="clear"
+      @mousedown.prevent.stop=""
+    ></i>
+    <i
+      class="spin-loader relative"
+      v-if="makingRequest"
+      @click.stop.prevent="clear"
+      @mousedown.prevent.stop=""
+    ></i>
+  <translate-switcher></translate-switcher>
+  <theme-switcher @theme-changed="selectTheme"></theme-switcher>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/header/theme-switcher.php ---></search-bar>
+  <ul
+    class="autocomplete"
+    v-if="hasFocus && hits.length"
+  >
+    <li
+      v-for="(hit, index) of hits"
+      :class="{selected: selected === index}"
+      @mousedown.prevent.stop=""
+      @click.prevent="executeSearch(hit, $event)"
+      :key="hit"
+    >
+      <a :href="'/search/audio?query='+hit">{{ hit }}</a>
+    </li>
+  </ul>
+  <transition name="fade">
+    <div
+      id="search-overlay"
+      v-if="hasFocus"
+      @click="blurInput"
+    ></div>
+  </transition>
+</div>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/components/header/search-bar.php ---><nav id="main-nav">
+  <ul class="menu-bar">
+    <li class="mobile-text"><a href="/">Home</a></li>
+<li><a href="/products">Pricing</a></li>
+<li>
+  <a
+    href="https://soundsnap.zendesk.com/hc/en-us"
+    target="_blank"
+    >FAQ</a
+  >
+</li>
+<li><a href="/store">SFXHD</a></li>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/nav/links.php --->
+        <li>
+      <a
+        href="/login"
+        class="profile-name"
+        rel="modal:open"
+      >Login</a>
+      <template v-if="theme.feature.showRegisterLink">
+        <span class="desktop-text">/</span>
+        <a
+          href="/register"
+          class="profile-name"
+          rel="modal:open"
+        >Register</a>
+      </template>
+    </li>
+      </ul>
+  <div class="social">
+    <a
+  href="https://www.facebook.com/Soundsnap"
+  class="icon-facebook"
+  title="Soundsnap on Facebook"
+  target="_blank"
+></a>
+<a
+  href="https://www.instagram.com/soundsnapsfx"
+  class="icon-instagram"
+  title="Soundsnap on Instagram"
+  target="_blank"
+></a>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/nav/social-links.php --->
+  </div>
+  <div class="menu-close icon-close"></div>
+</nav>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/components/header/nav.php ---></div>
+</div>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/components/header.php --->
+    <div
+      id="maincontent"
+      class="maincontent"
+    >
+      <div
+        id="content"
+        role="main"
+      >
+        <div id="main"><div class="heading-wrapper dark"><h1>Join the industry standard<br>sound effects library</h1>
+  <div class="description">
+    and start downloading from a library of 467,875+ professional sounds
+  </div><!-- included from: /src/static/themes/soundsnap5/layouts/partials/components/products/header.php --->
+</div>
+<div class="container"><div
+  v-cloak
+  class="commerce-products row"
+>
+  <div
+    v-if="packs.length"
+    :class="'col-12 col-sm-'+productGroups.packsCss"
+  >
+    <div class="products-container">
+      <div class="products-header">{{ packsHeader }}</div>
+      <div class="products-details">
+        <div class="product_content"
+             v-for="detail in packs"
+             :key="detail.id"
+        >
+          <div class="product_detail">
+            <div class="product_title">{{ detail.name }}</div><div class="product_price">
+  <span class="dollar-sign">{{ detail.currency_symbol }}</span>
+  <span :id="'product_value_'+detail.id" class="product_value">{{ detail.price_formatted }}</span>
+  <span
+    class="product_length"
+    v-if="detail.strInterval"
+  >
+    {{ detail.strInterval }}
+  </span>
+</div>
+<div :id="'product_'+ detail.id">
+  <product-form-component :productdata="detail"></product-form-component>
+</div>
+<div class="product_description">
+  <span v-html="detail.description"></span><span
+  class="icon-info hand"
+  v-if="detail.notes"
+></span>
+<div
+  class="info-tooltip"
+  v-if="detail.notes"
+  :id="'tooltip_'+detail.id"
+  v-html="detail.notes"
+></div>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/products/product-info.php --->
+</div>
+<div
+  v-if="detail.is_current"
+  class="badge badge-primary-lg block-center"
+>
+  Current subscription
+</div>
+<a
+  v-else-if="detail.is_allowed && !isLoggedIn"
+  :href="detail.checkout_url"
+  class="button-link  block-center"
+  rel="modal:open"
+>
+  <span v-if="detail.is_default">Start for free</span>
+  <span v-else-if="detail.strTrial">Start free {{ detail.strTrial }} trial</span>
+  <span v-else>Access Now</span>
+</a>
+<a
+  v-else-if="detail.is_allowed && isLoggedIn"
+  :href="detail.checkout_url"
+  class="button-link block-center"
+>
+  <span v-if="detail.strTrial">Start free {{ detail.strTrial }} trial</span>
+  <span v-else>Access Now</span>
+</a>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/components/products/product.php --->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    v-if="subscriptions.length"
+    :class="'col-12 col-sm-'+productGroups.subsCss"
+  >
+    <div class="products-container">
+      <div class="products-header">{{ subscriptionHeader }}</div>
+      <product-seats-component></product-seats-component>
+      <div class="products-details">
+        <div class="product_content"
+             v-for="detail in subscriptions"
+             :key="detail.id"
+        >
+          <div class="product_detail">
+            <div class="product_title">{{ detail.name }}</div><div class="product_price">
+  <span class="dollar-sign">{{ detail.currency_symbol }}</span>
+  <span :id="'product_value_'+detail.id" class="product_value">{{ detail.price_formatted }}</span>
+  <span
+    class="product_length"
+    v-if="detail.strInterval"
+  >
+    {{ detail.strInterval }}
+  </span>
+</div>
+<div :id="'product_'+ detail.id">
+  <product-form-component :productdata="detail"></product-form-component>
+</div>
+<div class="product_description">
+  <span v-html="detail.description"></span><span
+  class="icon-info hand"
+  v-if="detail.notes"
+></span>
+<div
+  class="info-tooltip"
+  v-if="detail.notes"
+  :id="'tooltip_'+detail.id"
+  v-html="detail.notes"
+></div>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/products/product-info.php --->
+</div>
+<div
+  v-if="detail.is_current"
+  class="badge badge-primary-lg block-center"
+>
+  Current subscription
+</div>
+<a
+  v-else-if="detail.is_allowed && !isLoggedIn"
+  :href="detail.checkout_url"
+  class="button-link  block-center"
+  rel="modal:open"
+>
+  <span v-if="detail.is_default">Start for free</span>
+  <span v-else-if="detail.strTrial">Start free {{ detail.strTrial }} trial</span>
+  <span v-else>Access Now</span>
+</a>
+<a
+  v-else-if="detail.is_allowed && isLoggedIn"
+  :href="detail.checkout_url"
+  class="button-link block-center"
+>
+  <span v-if="detail.strTrial">Start free {{ detail.strTrial }} trial</span>
+  <span v-else>Access Now</span>
+</a>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/components/products/product.php --->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/products/products.php --->
+  <div class="feature center container-m">
+    <div>
+      <p>Need a multi-seat license?
+        <a
+          href="https://soundsnap.zendesk.com/hc/en-us/requests/new"
+          target="_blank" class="primary-link">
+          Talk to us
+        </a>
+      </p>
+    </div>
+    <div>
+      <h3>What does the subscription license cover?</h3>
+        <p class="description">You can use all the sounds and music in commercial work and all mediums: web, broadcast, film, TV, video games, apps and podcasts. The license is perpetual (forever) and you don't need to pay any extra fees.</p>
+    </div>
+  </div>
+  <div class="commerce-brands">
+    <h2 class="status-label">We are trusted by some of the biggest media and advertising brands</h2><div class="brands-container"><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-hbo.svg?1718100229"
+        alt="hbo"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-aljazeera.svg?1718100229"
+        alt="aljazeera"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-zynga.svg?1718100229"
+        alt="zynga"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-cbs.svg?1718100229"
+        alt="cbs"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-nike.svg?1718100229"
+        alt="nike"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-nickelodeon.svg?1718100229"
+        alt="nickelodeon"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-pixar.svg?1718100229"
+        alt="pixar"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-bbc.svg?1718100229"
+        alt="bbc"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-saatchi.svg?1718100229"
+        alt="saatchi"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-mtv.svg?1718100229"
+        alt="mtv"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-vice.svg?1718100229"
+        alt="vice"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-nbc.svg?1718100229"
+        alt="nbc"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-ogilvy.svg?1718100229"
+        alt="ogilvy"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-disney.svg?1718100229"
+        alt="disney"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-guitar-hero.svg?1718100229"
+        alt="guitar hero"
+      />
+    </div><div>
+      <img
+        src="/themes/soundsnap5/assets/clients/client-playstation.svg?1718100229"
+        alt="playstation"
+      />
+    </div></div>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/components/products/brands.php --->
+  </div>
+</div>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/products/sections.php --->
+        </div>
+      </div>
+    </div><footer
+  id="footer"
+  class="footer"
+>
+  <div class="container footer-content">
+    <div class="logo">
+      <a href="/">
+        <img
+          width="113"
+          height="32"
+          src="/themes/soundsnap5/assets/svg/logo.svg"
+          alt="Sounds from Soundsnap"
+        />
+      </a>
+    </div>
+    <div class="links"><section class="col">
+  <div class="footer-heading">Product</div>
+  <a href="/browse">Browse Sounds</a>
+  <a href="/products">Pricing</a>
+  <a
+    href="https://soundsnap.zendesk.com/hc/en-us"
+    target="_blank"
+  >
+    FAQ
+  </a>
+</section>
+<section class="col">
+  <div class="footer-heading">Company</div>
+  <a href="/jobs">Jobs</a>
+  <a href="/education">Education</a>
+  <a
+    href="https://soundsnap.zendesk.com/hc/en-us/requests/new"
+    target="_blank"
+  >
+    Contact
+  </a>
+  <a
+    href="https://www.beatopia.com"
+    target="_blank"
+  >
+    Type Beats
+  </a>
+</section>
+<section class="col">
+  <div class="footer-heading">Legal</div>
+  <a href="/stock-music/license">Music License</a>
+  <a href="/sound-effects/license">Sound Effects License</a>
+  <a href="/tos">Terms of Use</a>
+  <a href="/privacy">Privacy Policy</a>
+  <div
+    class="link ot-sdk-show-settings"
+    id="ot-sdk-btn"
+  >
+  </div>
+</section>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/nav/footer-links.php ---></div>
+    <div class="social"><a
+  href="https://www.facebook.com/Soundsnap"
+  class="icon-facebook"
+  title="Soundsnap on Facebook"
+  target="_blank"
+></a>
+<a
+  href="https://www.instagram.com/soundsnapsfx"
+  class="icon-instagram"
+  title="Soundsnap on Instagram"
+  target="_blank"
+></a>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/diff/nav/social-links.php ---></div>
+  </div>
+  <div class="copyright">Soundsnap &copy; 2008 - 2024, All rights reserved.</div>
+</footer>
+<!-- included from: /src/static/themes/soundsnap5/layouts/partials/components/footer.php ---></div><!--replaced_js_output_home-->
+  <!--replaced_js_output_footer-->
+<script  src="https://cdn.jsdelivr.net/npm/vue@2.6.12/dist/vue.min.js"></script>
+<script  src="https://cdn.jsdelivr.net/npm/typesense@0.15.0/dist/typesense.min.js"></script>
+<script  src="https://cdn.jsdelivr.net/npm/jquery-modal@0.9.1/jquery.modal.min.js"></script>
+<script src="/./themes/soundsnap5/js/footer.min.eb725699.js"></script><!--replaced_js_output_footer_audio-->
+  <script id="mount">
+    apps.doMount('product', productApp, '#maincontent')
+    apps.doMount('querySuggest', querySuggestApp, '#search')
+    apps.doMount('messagesApp', messagesApp, '#messages')
+  </script>
+<!-- included from: /src/static/themes/soundsnap5/layouts/products/single.php -->
+<script id="mount-all">
+    if (typeof querySuggestApp !== undefined) apps.doMount('querySuggest', querySuggestApp, '#search')
+    if (typeof menuApp !== undefined) apps.doMount('menulApp', menulApp, '#main-nav')
+    if (typeof loginApp !== undefined) apps.doMount('loginApp', loginApp, '#maincontent')
+    //if (typeof messagesApp !== undefined) apps.doMount('messagesApp', messagesApp, '#messages')
+  </script>
+  </body>
+</html>
